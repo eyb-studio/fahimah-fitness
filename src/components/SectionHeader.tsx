@@ -20,7 +20,7 @@ export function SectionHeader({
       }
     >
       <Reveal delay={0} fromY={20}>
-        <p className="text-mono text-bone/50">{eyebrow}</p>
+        <p className="text-mono text-rose">{eyebrow}</p>
       </Reveal>
       <Reveal delay={0.1} fromY={30}>
         <h2 className="mt-4 text-display text-[clamp(2.5rem,6vw,5.5rem)] leading-[1] text-bone">

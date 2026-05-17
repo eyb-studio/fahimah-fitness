@@ -1,22 +1,22 @@
 {
   "meta": {
-    "title": "AB7 GYM — Train. Fuel. Recover.",
-    "description": "Ajman's premier fitness destination. Powerlifting, bodybuilding, supplements, diet food, and a full equipment floor. Men's and ladies' hours."
+    "title": "Fahima Fitness — Ladies-Only Studio in Ajman",
+    "description": "Ajman's leading ladies-only fitness studio on the corniche. Group classes, weight loss programs, strength training, boxing, and Zumba — coached by Fahima & Rahma."
   },
   "nav": {
     "packages": "Packages",
-    "supplements": "Supplements",
-    "diet": "Diet Food",
-    "equipment": "Equipment",
+    "supplements": "Wellness Shop",
+    "diet": "Nutrition",
+    "equipment": "Classes",
     "coaches": "Coaches",
     "contact": "Contact",
-    "join": "Join AB7"
+    "join": "Join Fahima"
   },
   "hero": {
-    "eyebrow": "Ajman · AB7 GYM",
+    "eyebrow": "Ajman · Ladies Only",
     "headline_top": "TRAIN ×",
-    "headline_bottom": "ELEVATE",
-    "tagline": "A complete gym — iron, supplements, healthy meals, and the team that gets you there.",
+    "headline_bottom": "TRANSFORM",
+    "tagline": "A women-only studio on the Ajman corniche. Real results, real coaches, and a community that lifts you up.",
     "cta_primary": "See packages",
     "cta_secondary": "Visit us",
     "scroll": "Scroll"
@@ -24,129 +24,129 @@
   "manifesto": {
     "lines": [
       "We don't sell memberships.",
-      "We sell the work,",
-      "the fuel, and the recovery —",
-      "everything you need under one roof."
+      "We build confidence,",
+      "shape bodies, and create",
+      "a space that's only for you."
     ],
-    "signoff": "— AB7"
+    "signoff": "— Fahima"
   },
   "space": {
-    "eyebrow": "The Space",
-    "title": "Two floors. Full kit.",
-    "subtitle": "All the latest equipment, modern facility, separate men's and ladies' hours. Open until 2 AM, every day.",
+    "eyebrow": "The Studio",
+    "title": "Sea-view floor. Just for you.",
+    "subtitle": "Owais Tower, 9th floor — overlooking the Ajman corniche. A modern, women-only studio open every day except Friday, from 7 AM to 10 PM.",
     "stats": [
-      { "value": "2", "label": "Floors" },
-      { "value": "100+", "label": "Machines" },
-      { "value": "4.6", "label": "Google Rating" },
-      { "value": "2 AM", "label": "Closes" }
+      { "value": "4.8", "label": "Google Rating" },
+      { "value": "142+", "label": "Reviews" },
+      { "value": "9F", "label": "Sea View" },
+      { "value": "15h", "label": "Open Daily" }
     ]
   },
   "disciplines": {
-    "eyebrow": "Disciplines",
-    "title": "Every way to train.",
+    "eyebrow": "Classes",
+    "title": "Every way to move.",
     "items": [
       {
-        "name": "Bodybuilding",
+        "name": "Fat To Fit",
         "tag": "Flagship",
-        "desc": "Hammer Strength, Cybex, full dumbbell racks. Mirrors, machines, and the space to actually use them."
+        "desc": "Our signature weight-loss program. Real results in weeks — built around your body, not someone else's."
       },
       {
-        "name": "Powerlifting",
-        "tag": "Iron",
-        "desc": "Real platforms, Olympic bars, calibrated plates. For the people who measure progress in kilos."
-      },
-      {
-        "name": "Aerobics",
+        "name": "Step Aero",
         "tag": "Cardio",
-        "desc": "Group sessions, treadmills, bikes, ellipticals. Ladies' hours with a dedicated trainer."
+        "desc": "Choreographed step routines that torch calories and build endurance. Music-led, beginner-friendly."
+      },
+      {
+        "name": "Boxing",
+        "tag": "Combat",
+        "desc": "Heavy bags, gloves, and the confidence that comes from throwing a real punch. Coached, never intimidating."
+      },
+      {
+        "name": "Strength Training",
+        "tag": "Iron",
+        "desc": "Build lean muscle in a women-only space. Programs that get stronger, not bulkier — and the form to do it safely."
+      },
+      {
+        "name": "Zumba & Dance",
+        "tag": "Dance",
+        "desc": "High-energy dance fitness. Burn calories, learn moves, leave smiling. No experience needed."
       },
       {
         "name": "Personal Training",
         "tag": "1-on-1",
-        "desc": "Programmed coaching with experienced trainers. Cut, bulk, strength, prep — whatever the goal is."
-      },
-      {
-        "name": "Nutrition Consulting",
-        "tag": "Diet",
-        "desc": "Plans built around the work. Healthy meals on-site, supplements at the counter — no guesswork."
-      },
-      {
-        "name": "Ladies' Section",
-        "tag": "Private",
-        "desc": "Dedicated hours and a women-only environment. Same equipment, same coaching, same standards."
+        "desc": "One-on-one with Coach Fahima or Coach Rahma. Custom programming, nutrition guidance, and accountability."
       }
     ]
   },
   "coaches": {
     "eyebrow": "The Team",
     "title": "Known by name.",
-    "subtitle": "Not staff. Not employees. The reason people come back.",
+    "subtitle": "Not staff. Not employees. The reason members come back week after week.",
     "list": [
       {
-        "name": "Coach Aboud",
-        "role": "Head Coach",
-        "spec": "Bodybuilding · Competition Prep"
+        "name": "Coach Fahima",
+        "role": "Founder & Head Coach",
+        "spec": "Bodybuilding · Strength · 6+ Years"
       },
       {
-        "name": "Coach Faisal",
-        "role": "Strength Lead",
-        "spec": "Powerlifting · Programming"
+        "name": "Coach Rahma",
+        "role": "Senior Coach",
+        "spec": "Fat Loss · HIIT · Group Training"
       },
       {
-        "name": "Coach Layla",
-        "role": "Ladies' Lead",
-        "spec": "Aerobics · Fat Loss"
+        "name": "Coach Yara",
+        "role": "Dance & Cardio Lead",
+        "spec": "Zumba · Step Aero · Choreography"
       }
     ]
   },
   "packages": {
     "eyebrow": "Packages",
-    "title": "Pick your run.",
-    "subtitle": "Reasonable prices. Full access. No upsells inside — just the gym, the equipment, and the team.",
+    "title": "Pick your path.",
+    "subtitle": "Honest pricing, full access to every class, and the team behind you. No hidden fees, no upsells inside.",
     "plans": [
-      { "name": "Daily", "price": "20", "period": "/ day", "highlight": false, "perks": ["Full gym access", "All equipment", "Drop in, no commitment"] },
-      { "name": "Weekly", "price": "99", "period": "/ week", "highlight": false, "perks": ["Full gym access", "7 consecutive days", "Try us out properly"] },
-      { "name": "Monthly", "price": "249", "period": "/ month", "highlight": false, "perks": ["Full gym access", "All equipment", "Open until 2 AM"] },
-      { "name": "3 Months", "price": "599", "period": "/ 3 months", "highlight": true, "perks": ["Save 148 AED", "Full gym access", "Progress check-ins", "Best balance of value"] },
-      { "name": "6 Months", "price": "999", "period": "/ 6 months", "highlight": false, "perks": ["Save 495 AED", "Full gym access", "Priority booking"] },
-      { "name": "Annual", "price": "1,450", "period": "/ year", "highlight": false, "perks": ["Save 1,538 AED", "Full gym access", "Locker included", "Best price per day"] }
+      { "name": "Day Pass", "price": "50", "period": "/ day", "highlight": false, "perks": ["1 class of your choice", "Full studio access", "No commitment"] },
+      { "name": "10-Class Pack", "price": "400", "period": "/ 10 classes", "highlight": false, "perks": ["Any 10 group classes", "Use within 60 days", "Great for trying everything"] },
+      { "name": "Monthly", "price": "450", "period": "/ month", "highlight": false, "perks": ["Unlimited classes", "All coaches included", "Body composition check-in"] },
+      { "name": "3 Months", "price": "1,200", "period": "/ 3 months", "highlight": true, "perks": ["Save 150 AED", "Unlimited classes", "Monthly progress review", "Best balance of value"] },
+      { "name": "6 Months", "price": "2,100", "period": "/ 6 months", "highlight": false, "perks": ["Save 600 AED", "Unlimited classes", "Free nutrition consult"] },
+      { "name": "Annual", "price": "3,800", "period": "/ year", "highlight": false, "perks": ["Save 1,600 AED", "Unlimited classes", "Free PT intro session", "Best price per day"] }
     ],
     "addon": {
       "label": "Add-On",
       "name": "Personal Training",
-      "price": "1,000",
-      "period": "/ month",
-      "desc": "1-on-1 coaching with a senior trainer. Programming, form, accountability."
+      "price": "1,200",
+      "period": "/ 8 sessions",
+      "desc": "1-on-1 coaching with Coach Fahima or Coach Rahma. Custom programming, hands-on form coaching, accountability."
     },
     "currency": "AED",
     "cta": "WhatsApp to join",
     "cta_call": "Call to join"
   },
   "supplements": {
-    "eyebrow": "Shop",
-    "title": "Supplements that work.",
-    "subtitle": "Honest brands. Honest dosing. Ask the counter — we use what we sell.",
+    "eyebrow": "Wellness Shop",
+    "title": "Essentials for the journey.",
+    "subtitle": "A curated shop of supplements and wellness products our coaches actually use. Built for women, by women.",
     "categories": [
       "All",
       "Protein",
-      "Pre-Workout",
-      "Creatine",
+      "Weight Loss",
+      "Beauty",
       "Recovery",
       "Vitamins"
     ],
     "products": [
-      { "name": "Whey Protein Isolate", "brand": "ON Gold Standard", "price": "245", "category": "Protein", "size": "2.27 kg", "tag": "Best Seller", "image": "photo-1693996046865-19217d179161" },
-      { "name": "Mass Gainer", "brand": "MuscleTech", "price": "215", "category": "Protein", "size": "5.4 kg", "tag": "Bulk", "image": "photo-1693996045300-521e9d08cabc" },
-      { "name": "Pre-Workout C4", "brand": "Cellucor", "price": "135", "category": "Pre-Workout", "size": "30 servings", "tag": "Energy", "image": "photo-1680265158261-5fd6ba5d9959" },
-      { "name": "Creatine Monohydrate", "brand": "Optimum Nutrition", "price": "95", "category": "Creatine", "size": "300g", "tag": "Daily", "image": "photo-1693996045463-6ea86d10a2e7" },
-      { "name": "BCAA 2:1:1", "brand": "Scivation Xtend", "price": "120", "category": "Recovery", "size": "30 servings", "tag": "Intra", "image": "photo-1704650312191-005ab02786f5" },
-      { "name": "Casein Protein", "brand": "Dymatize Elite", "price": "180", "category": "Protein", "size": "1.8 kg", "tag": "Night", "image": "photo-1693996045899-7cf0ac0229c7" },
-      { "name": "Pre-Workout Total War", "brand": "Redcon1", "price": "165", "category": "Pre-Workout", "size": "30 servings", "tag": "Strong", "image": "photo-1593095948071-474c5cc2989d" },
-      { "name": "Multivitamin", "brand": "Animal Pak", "price": "150", "category": "Vitamins", "size": "44 packs", "tag": "Athlete", "image": "photo-1648139347040-857f024f8da4" },
+      { "name": "Whey Protein Isolate (Light)", "brand": "ON Gold Standard", "price": "245", "category": "Protein", "size": "2.27 kg", "tag": "Best Seller", "image": "photo-1693996046865-19217d179161" },
+      { "name": "Marine Collagen Peptides", "brand": "Vital Proteins", "price": "215", "category": "Beauty", "size": "284 g", "tag": "Skin & Hair", "image": "photo-1556228720-195a672e8a03" },
+      { "name": "Fat Burner — Women's Formula", "brand": "Optimum Nutrition", "price": "145", "category": "Weight Loss", "size": "60 caps", "tag": "Lean", "image": "photo-1680265158261-5fd6ba5d9959" },
+      { "name": "BCAA — Berry Bliss", "brand": "Scivation Xtend", "price": "120", "category": "Recovery", "size": "30 servings", "tag": "Intra", "image": "photo-1704650312191-005ab02786f5" },
+      { "name": "Biotin & Hair Vitamins", "brand": "Now Foods", "price": "85", "category": "Beauty", "size": "120 caps", "tag": "Hair · Nails", "image": "photo-1556228852-80b6e5eeff06" },
+      { "name": "Women's Multivitamin", "brand": "Garden of Life", "price": "150", "category": "Vitamins", "size": "60 tablets", "tag": "Daily", "image": "photo-1648139347040-857f024f8da4" },
+      { "name": "L-Carnitine Liquid", "brand": "MuscleTech", "price": "135", "category": "Weight Loss", "size": "473 ml", "tag": "Cardio Booster", "image": "photo-1593095948071-474c5cc2989d" },
+      { "name": "Whey Protein — Vanilla", "brand": "MuscleBlaze", "price": "175", "category": "Protein", "size": "2 kg", "tag": "Value", "image": "photo-1693996045369-781799bbaea0" },
       { "name": "Omega-3 Fish Oil", "brand": "Now Sports", "price": "75", "category": "Vitamins", "size": "200 caps", "tag": "Daily", "image": "photo-1687200267616-83a40f3e674c" },
-      { "name": "Glutamine", "brand": "Optimum Nutrition", "price": "85", "category": "Recovery", "size": "300g", "tag": "Recovery", "image": "photo-1584116831289-e53912463c35" },
-      { "name": "Whey Protein", "brand": "MuscleBlaze", "price": "175", "category": "Protein", "size": "2 kg", "tag": "Value", "image": "photo-1693996045369-781799bbaea0" },
-      { "name": "ZMA", "brand": "Now Sports", "price": "65", "category": "Vitamins", "size": "180 caps", "tag": "Sleep", "image": "photo-1668440246393-e0b8b19a0bb7" }
+      { "name": "Glutamine", "brand": "Optimum Nutrition", "price": "85", "category": "Recovery", "size": "300 g", "tag": "Recovery", "image": "photo-1584116831289-e53912463c35" },
+      { "name": "Iron + Folic Acid", "brand": "Nature Made", "price": "65", "category": "Vitamins", "size": "180 tablets", "tag": "Essential", "image": "photo-1668440246393-e0b8b19a0bb7" },
+      { "name": "Plant Protein — Vanilla", "brand": "Vega Sport", "price": "195", "category": "Protein", "size": "1.6 kg", "tag": "Vegan", "image": "photo-1693996045463-6ea86d10a2e7" }
     ],
     "in_stock": "In stock",
     "size_label": "Size",
@@ -155,127 +155,66 @@
     "currency": "AED"
   },
   "diet": {
-    "eyebrow": "Diet Food",
-    "title": "Fuel that matches the work.",
-    "subtitle": "Daily prepped meals, built around macros. High protein, real food, delivered fresh.",
-    "tags": ["High Protein", "Calorie-Counted", "Halal", "Prepped Daily"],
+    "eyebrow": "Nutrition",
+    "title": "Eat for the body you want.",
+    "subtitle": "Custom meal plans built with Coach Fahima. Macros that match your training, food that's actually good — no crash diets, no shakes-only.",
+    "tags": ["Custom Macros", "Weight Loss Focus", "Halal", "Built Around You"],
     "plans": [
-      { "meals": "2", "label": "Meals / day", "price": "1,100", "currency": "AED", "popular": false },
-      { "meals": "3", "label": "Meals / day", "price": "1,500", "currency": "AED", "popular": true },
-      { "meals": "4", "label": "Meals / day", "price": "2,000", "currency": "AED", "popular": false },
-      { "meals": "5", "label": "Meals / day", "price": "2,300", "currency": "AED", "popular": false }
+      { "meals": "1", "label": "Consult / month", "price": "350", "currency": "AED", "popular": false },
+      { "meals": "2", "label": "Consults / month", "price": "600", "currency": "AED", "popular": true },
+      { "meals": "4", "label": "Consults / month", "price": "1,000", "currency": "AED", "popular": false },
+      { "meals": "8", "label": "Consults / month", "price": "1,800", "currency": "AED", "popular": false }
     ],
-    "menu_eyebrow": "This Week's Menu",
-    "menu_title": "What you'll be eating.",
+    "menu_eyebrow": "Sample Day",
+    "menu_title": "What your plan might look like.",
     "menu": [
-      { "name": "Grilled Chicken & Rice", "macros": "P 52g · C 65g · F 8g", "kcal": "560 kcal", "meal": "Lunch / Dinner" },
-      { "name": "Salmon & Sweet Potato", "macros": "P 38g · C 45g · F 18g", "kcal": "510 kcal", "meal": "Lunch / Dinner" },
-      { "name": "Lean Beef Steak & Greens", "macros": "P 45g · C 30g · F 15g", "kcal": "460 kcal", "meal": "Lunch / Dinner" },
       { "name": "Egg White Omelette & Oats", "macros": "P 30g · C 50g · F 6g", "kcal": "390 kcal", "meal": "Breakfast" },
-      { "name": "Greek Yogurt Protein Bowl", "macros": "P 28g · C 35g · F 5g", "kcal": "310 kcal", "meal": "Breakfast / Snack" },
-      { "name": "Turkey Wrap & Avocado", "macros": "P 36g · C 40g · F 14g", "kcal": "440 kcal", "meal": "Lunch" }
+      { "name": "Greek Yogurt & Berry Bowl", "macros": "P 28g · C 35g · F 5g", "kcal": "310 kcal", "meal": "Snack" },
+      { "name": "Grilled Chicken & Quinoa", "macros": "P 45g · C 55g · F 8g", "kcal": "500 kcal", "meal": "Lunch" },
+      { "name": "Turkey Wrap & Avocado", "macros": "P 36g · C 40g · F 14g", "kcal": "440 kcal", "meal": "Snack" },
+      { "name": "Baked Salmon & Greens", "macros": "P 38g · C 25g · F 18g", "kcal": "450 kcal", "meal": "Dinner" },
+      { "name": "Casein Protein & Almonds", "macros": "P 26g · C 8g · F 12g", "kcal": "230 kcal", "meal": "Before Bed" }
     ],
-    "footnote": "Prices per month. Delivery available across Ajman, Sharjah, and Dubai.",
-    "cta": "Order on WhatsApp"
+    "footnote": "Plans built by Coach Fahima. Consultations in-studio or on WhatsApp — your choice.",
+    "cta": "Book on WhatsApp"
   },
   "equipment": {
-    "eyebrow": "Equipment",
-    "title": "Built around every muscle group.",
-    "subtitle": "Two floors. Every machine, free weight, and bar you'd expect — plus the ones you wouldn't. Browse by muscle group below.",
-    "count_label": "machines",
+    "eyebrow": "Weekly Schedule",
+    "title": "Find your class.",
+    "subtitle": "Three time slots a day, Saturday through Thursday. Rest day Wednesday evening. Drop in any class — no booking needed.",
+    "count_label": "classes",
     "categories": [
       {
-        "name": "Chest",
-        "summary": "Heavy presses, machines, and flies for a thicker chest.",
+        "name": "Morning — 10:00 AM",
+        "summary": "Start the day strong. Strength, cardio, and high-energy classes to set your tone.",
         "items": [
-          { "name": "Bench Press", "image": "photo-1690731033723-ad718c6e585a" },
-          { "name": "Incline Bench Press", "image": "photo-1652363722833-509b3aac287b" },
-          { "name": "Pec Deck (Butterfly)", "image": "photo-1623874106686-5be2b325c8f1" },
-          { "name": "Cable Crossover", "image": "photo-1578874691223-64558a3ca096" },
-          { "name": "Chest Press Machine", "image": "photo-1692372372344-41aed374b848" },
-          { "name": "Dumbbell Bench / Flies", "image": "photo-1603734220970-25a0b335ca01" }
+          { "name": "Saturday — Step Aero", "image": "photo-1571902943202-507ec2618e8f" },
+          { "name": "Monday — Fat To Fit", "image": "photo-1518611012118-696072aa579a" },
+          { "name": "Tuesday — Strength Training", "image": "photo-1583454110551-21f2fa2afe61" },
+          { "name": "Wednesday — Boot Camp", "image": "photo-1601422407692-ec4eeec1d9b3" },
+          { "name": "Thursday — Bands & Core", "image": "photo-1517344884509-a0c97ec11bcc" }
         ]
       },
       {
-        "name": "Back",
-        "summary": "Pulldowns, rows, and pull-up stations to build a thicker back.",
+        "name": "Afternoon — 5:00 PM",
+        "summary": "Beat the heat. The most popular block — choreographed cardio and full-body work.",
         "items": [
-          { "name": "Lat Pulldown", "image": "photo-1571902943202-507ec2618e8f" },
-          { "name": "Pull-Up Bar", "image": "photo-1601422407692-ec4eeec1d9b3" },
-          { "name": "T-Bar Row", "image": "photo-1722925541142-5db2668ca492" },
-          { "name": "Cable Row", "image": "photo-1576678927484-cc907957088c" },
-          { "name": "Deadlift Platform", "image": "photo-1581009146145-b5ef050c2e1e" },
-          { "name": "Seated Row Machine", "image": "photo-1728486145245-d4cb0c9c3470" }
+          { "name": "Saturday — Fat To Fit", "image": "photo-1518611012118-696072aa579a" },
+          { "name": "Monday — Step Aero", "image": "photo-1571902943202-507ec2618e8f" },
+          { "name": "Tuesday — Boot Camp", "image": "photo-1601422407692-ec4eeec1d9b3" },
+          { "name": "Wednesday — REST DAY", "image": "photo-1518609878373-06d740f60d8b" },
+          { "name": "Thursday — Bands & Core", "image": "photo-1517344884509-a0c97ec11bcc" }
         ]
       },
       {
-        "name": "Legs",
-        "summary": "Squat racks, presses, and isolation work for quads, hamstrings, and calves.",
+        "name": "Evening — 7:30 PM",
+        "summary": "Wind down with intensity. Weights, HIIT, and dance to close out the day.",
         "items": [
-          { "name": "Squat Rack", "image": "photo-1652363722856-214ce6a06a44" },
-          { "name": "Leg Press", "image": "photo-1434682772747-f16d3ea162c3" },
-          { "name": "Hack Squat", "image": "photo-1434608519344-49d77a699e1d" },
-          { "name": "Leg Curl", "image": "photo-1775993719568-290840203239" },
-          { "name": "Leg Extension", "image": "photo-1597341790240-8c6c568df852" },
-          { "name": "Standing & Seated Calf", "image": "photo-1571019613454-1cb2f99b2d8b" }
-        ]
-      },
-      {
-        "name": "Shoulders",
-        "summary": "Presses, raises, and Smith machine work for capped delts.",
-        "items": [
-          { "name": "Shoulder Press Machine", "image": "photo-1605296867424-35fc25c9212a" },
-          { "name": "Lateral Raise Machine", "image": "photo-1534438327276-14e5300c3a48" },
-          { "name": "Smith Machine", "image": "photo-1704502889077-367498a8900f" },
-          { "name": "Military Press Station", "image": "photo-1534368270820-9de3d8053204" },
-          { "name": "Cable Lateral", "image": "photo-1583454110551-21f2fa2afe61" }
-        ]
-      },
-      {
-        "name": "Arms",
-        "summary": "Cables, dumbbells, and preacher work for biceps, triceps, and forearms.",
-        "items": [
-          { "name": "Preacher Curl Bench", "image": "photo-1586066626871-9e697071bda6" },
-          { "name": "Tricep Pushdown", "image": "photo-1590239926044-4131f5d0654d" },
-          { "name": "Cable Bicep Curl", "image": "photo-1603077492340-e6e62b2a688b" },
-          { "name": "Hammer Curl Bar", "image": "photo-1584827387150-8ae4caebe906" },
-          { "name": "Tricep Dip Station", "image": "photo-1641582858581-7eb78baec60d" },
-          { "name": "Dumbbells (1 → 60kg)", "image": "photo-1534438327276-14e5300c3a48" }
-        ]
-      },
-      {
-        "name": "Abs & Core",
-        "summary": "Cable, hanging, and decline work to actually build the core.",
-        "items": [
-          { "name": "Cable Crunch Station", "image": "photo-1558611848-73f7eb4001a1" },
-          { "name": "Ab Bench", "image": "photo-1605296867424-35fc25c9212a" },
-          { "name": "Decline Bench", "image": "photo-1652363722833-509b3aac287b" },
-          { "name": "Hanging Leg Raise", "image": "photo-1601422407692-ec4eeec1d9b3" },
-          { "name": "Roman Chair", "image": "photo-1571019613454-1cb2f99b2d8b" }
-        ]
-      },
-      {
-        "name": "Cardio",
-        "summary": "Treadmills, bikes, rowers, and stair climbers from the top brands.",
-        "items": [
-          { "name": "Treadmills (Life Fitness)", "image": "photo-1599058917212-d750089bc07e" },
-          { "name": "Air Bike (Assault)", "image": "photo-1648995361141-30676a75fd27" },
-          { "name": "Rowing Machine (Concept2)", "image": "photo-1633394782240-f81aba3f850d" },
-          { "name": "StairMaster", "image": "photo-1638183395699-2c0db5b6afbb" },
-          { "name": "Elliptical", "image": "photo-1721394749382-223a18ce8bb9" },
-          { "name": "Spin Bike", "image": "photo-1578763363228-6e8428de69b2" }
-        ]
-      },
-      {
-        "name": "Combat & Functional",
-        "summary": "Boxing, kettlebells, ropes, and plyo for everything outside the rack.",
-        "items": [
-          { "name": "Heavy Bags", "image": "photo-1716307043003-dbe6a5cc496e" },
-          { "name": "Boxing Ring", "image": "photo-1575747515871-2e323827539e" },
-          { "name": "Speed Bag · Double-End", "image": "photo-1716307046875-4c4ba2f43cab" },
-          { "name": "Kettlebells (8 → 48kg)", "image": "photo-1633394782368-6e7260566004" },
-          { "name": "Battle Ropes", "image": "photo-1716306886418-f84f6d4c2f3a" },
-          { "name": "Plyo Boxes & Sled", "image": "photo-1557564437-0995702f88fc" }
+          { "name": "Saturday — Step & Weights", "image": "photo-1583454110551-21f2fa2afe61" },
+          { "name": "Monday — Fat To Fit", "image": "photo-1518611012118-696072aa579a" },
+          { "name": "Tuesday — HIIT", "image": "photo-1549719386-74dfcbf7dbed" },
+          { "name": "Wednesday — Step Aero", "image": "photo-1571902943202-507ec2618e8f" },
+          { "name": "Thursday — Zumba", "image": "photo-1518310383802-640c2de311b2" }
         ]
       }
     ]
@@ -285,51 +224,51 @@
     "title": "What members say.",
     "quotes": [
       {
-        "text": "The most beautiful gym for professional bodybuilders. Clean and beautiful, the coaches are helpful. Amazing equipment for professionals.",
-        "name": "Ibrahim Sahawneh"
+        "text": "I joined Fahima Fitness mainly to get in shape and lose weight — and it has honestly been one of the best decisions I've made! 100% recommended.",
+        "name": "Reem Ahmed"
       },
       {
-        "text": "The gym has all the equipment, top-level trainers, protein supplements, and everything else is available.",
-        "name": "يحيى الجسمي"
+        "text": "The workouts really helped me with my weight, and I can clearly see the difference in my body shape. Truly worth trying.",
+        "name": "Basma Nour"
       },
       {
-        "text": "Excellent and quiet gym, and their prices are good. The equipment is very high-end and from the best companies.",
-        "name": "UAE 607"
+        "text": "The atmosphere is always positive and motivating, and the whole place feels welcoming. Special thanks to Coach Rahma for her dedication and professionalism.",
+        "name": "Mariam Tarek"
       },
       {
-        "text": "Clean and friendly environment, with lots of gym equipment, super friendly staff and one of the highly recommended places.",
-        "name": "Uzma Mohammed"
+        "text": "The best program I have ever subscribed to. People I haven't seen in a long time have noticed the loss of my weight. 10/10 would recommend!",
+        "name": "Nadeen Amro"
       },
       {
-        "text": "Latest equipment available. Service available for men and women, separate timings. Just go for it.",
-        "name": "Sattvir Singh"
+        "text": "This is honestly the best fitness center I have ever attended. Always clean, decent coaches, very supportive. I really transformed after joining this gym.",
+        "name": "Sarah Aladdin"
       },
       {
-        "text": "Good and clean gym. All equipment is new and covers all needed workouts for all muscles. Two levels — I liked it a lot.",
-        "name": "Ahmedref1"
+        "text": "Because of Coach Fahima, I switched from CrossFit to bodybuilding. I got excellent results — she's the first female personal trainer I trust completely.",
+        "name": "Wadima AlDhaheri"
       }
     ]
   },
   "cta": {
     "title": "Ready?",
     "subtitle": "Walk in. We'll show you around.",
-    "phone": "052 386 5965",
+    "phone": "056 230 1131",
     "call": "Call",
     "whatsapp": "WhatsApp",
     "directions": "Directions"
   },
   "footer": {
-    "address_line_1": "Near Al Imam Al Shafee Street",
-    "address_line_2": "Al Hamidiya 1, Ajman, UAE",
+    "address_line_1": "Owais Tower, 9th Floor · Al Nakhil 2",
+    "address_line_2": "Ajman Corniche, Ajman, UAE",
     "hours_label": "Hours",
-    "hours_value": "Open daily · Closes 2:00 AM",
-    "phone_label": "Phone",
+    "hours_value": "Sat–Thu · 7:00 AM – 10:00 PM · Closed Fridays",
+    "phone_label": "WhatsApp",
     "rating_label": "Google Reviews",
-    "rating_value": "4.6 ★ (82 reviews)",
-    "rights": "© 2026 AB7 GYM. All rights reserved.",
-    "tagline_small": "Train. Fuel. Recover.",
-    "shop_label": "Shop",
-    "gym_label": "Gym",
+    "rating_value": "4.8 ★ (142 reviews)",
+    "rights": "© 2026 Fahima Fitness. All rights reserved.",
+    "tagline_small": "Train. Transform. Together.",
+    "shop_label": "Wellness",
+    "gym_label": "Studio",
     "follow_label": "Follow"
   }
 }

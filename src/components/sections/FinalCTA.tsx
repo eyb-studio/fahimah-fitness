@@ -5,7 +5,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 type Props = { dict: Dictionary };
 
 const DIRECTIONS_URL =
-  "https://maps.google.com/?q=AB7+GYM+Al+Hamidiya+1+Ajman";
+  "https://maps.google.com/?q=Fahima+Fitness+Owais+Tower+Ajman+Corniche";
 
 export function FinalCTA({ dict }: Props) {
   const wa = whatsappLink(dict.cta.phone);
@@ -20,7 +20,7 @@ export function FinalCTA({ dict }: Props) {
         className="absolute inset-0 -z-10"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?q=80&w=2400&auto=format&fit=crop')",
+            "url('https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=2400&auto=format&fit=crop')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           filter: "grayscale(1) contrast(1.15) brightness(0.4)",
@@ -43,7 +43,7 @@ export function FinalCTA({ dict }: Props) {
           <div className="mt-12 flex flex-wrap items-center justify-center gap-4">
             <a
               href={`tel:${dict.cta.phone.replace(/\s/g, "")}`}
-              className="border border-bone bg-bone px-8 py-4 text-mono text-ink transition-all hover:bg-transparent hover:text-bone"
+              className="border border-rose bg-rose px-8 py-4 text-mono text-bone transition-all hover:bg-transparent hover:text-rose"
             >
               {dict.cta.call} · {dict.cta.phone}
             </a>

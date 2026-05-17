@@ -25,13 +25,13 @@ export function DietPlans({ dict, whatsappHref }: Props) {
                 className={cn(
                   "relative flex h-full flex-col border p-8 transition-all",
                   plan.popular
-                    ? "border-bone bg-bone text-ink"
-                    : "border-bone/15 bg-ink hover:border-bone/40",
+                    ? "border-rose bg-rose text-bone"
+                    : "border-bone/15 bg-ink hover:border-rose/40",
                 )}
               >
                 {plan.popular && (
-                  <div className="absolute -top-px left-0 right-0 mx-auto w-fit -translate-y-1/2 bg-coal px-4 py-1">
-                    <span className="text-mono text-bone">★ Most Popular</span>
+                  <div className="absolute -top-px left-0 right-0 mx-auto w-fit -translate-y-1/2 border border-rose bg-coal px-4 py-1">
+                    <span className="text-mono text-rose">★ Most Popular</span>
                   </div>
                 )}
 
@@ -39,7 +39,7 @@ export function DietPlans({ dict, whatsappHref }: Props) {
                   <span
                     className={cn(
                       "text-display text-6xl",
-                      plan.popular ? "text-ink" : "text-bone",
+                      plan.popular ? "text-bone" : "text-bone",
                     )}
                   >
                     {plan.meals}
@@ -47,7 +47,7 @@ export function DietPlans({ dict, whatsappHref }: Props) {
                   <span
                     className={cn(
                       "text-mono",
-                      plan.popular ? "text-ink/60" : "text-bone/50",
+                      plan.popular ? "text-bone/80" : "text-bone/50",
                     )}
                   >
                     {plan.label}
@@ -58,7 +58,7 @@ export function DietPlans({ dict, whatsappHref }: Props) {
                   <span
                     className={cn(
                       "text-display text-4xl",
-                      plan.popular ? "text-ink" : "text-bone",
+                      plan.popular ? "text-bone" : "text-bone",
                     )}
                   >
                     {plan.price}
@@ -66,7 +66,7 @@ export function DietPlans({ dict, whatsappHref }: Props) {
                   <span
                     className={cn(
                       "text-mono",
-                      plan.popular ? "text-ink/60" : "text-bone/40",
+                      plan.popular ? "text-bone/80" : "text-bone/40",
                     )}
                   >
                     {plan.currency} / mo
@@ -80,8 +80,8 @@ export function DietPlans({ dict, whatsappHref }: Props) {
                   className={cn(
                     "mt-10 inline-flex items-center justify-center border px-6 py-3 text-mono transition-all",
                     plan.popular
-                      ? "border-ink bg-ink text-bone hover:bg-transparent hover:text-ink"
-                      : "border-bone/40 text-bone hover:border-bone hover:bg-bone hover:text-ink",
+                      ? "border-bone bg-bone text-rose hover:bg-transparent hover:text-bone"
+                      : "border-rose/50 text-bone hover:border-rose hover:bg-rose hover:text-bone",
                   )}
                 >
                   {dict.diet.cta}

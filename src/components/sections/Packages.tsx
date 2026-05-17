@@ -22,20 +22,20 @@ export function Packages({ dict, whatsappHref }: Props) {
                 className={cn(
                   "group relative flex h-full flex-col border p-8 transition-all md:p-10",
                   plan.highlight
-                    ? "border-bone bg-bone text-ink"
-                    : "border-bone/15 bg-ink hover:border-bone/40",
+                    ? "border-rose bg-rose text-bone"
+                    : "border-bone/15 bg-ink hover:border-rose/40",
                 )}
               >
                 {plan.highlight && (
-                  <div className="absolute -top-px left-0 right-0 mx-auto w-fit -translate-y-1/2 bg-coal px-4 py-1">
-                    <span className="text-mono text-bone">★ Best Value</span>
+                  <div className="absolute -top-px left-0 right-0 mx-auto w-fit -translate-y-1/2 border border-rose bg-coal px-4 py-1">
+                    <span className="text-mono text-rose">★ Best Value</span>
                   </div>
                 )}
 
                 <p
                   className={cn(
                     "text-mono",
-                    plan.highlight ? "text-ink/60" : "text-bone/50",
+                    plan.highlight ? "text-bone/80" : "text-bone/50",
                   )}
                 >
                   {plan.name}
@@ -45,7 +45,7 @@ export function Packages({ dict, whatsappHref }: Props) {
                   <span
                     className={cn(
                       "text-display text-6xl md:text-7xl",
-                      plan.highlight ? "text-ink" : "text-bone",
+                      plan.highlight ? "text-bone" : "text-bone",
                     )}
                   >
                     {plan.price}
@@ -53,7 +53,7 @@ export function Packages({ dict, whatsappHref }: Props) {
                   <span
                     className={cn(
                       "text-mono",
-                      plan.highlight ? "text-ink/50" : "text-bone/40",
+                      plan.highlight ? "text-bone/70" : "text-bone/40",
                     )}
                   >
                     {dict.packages.currency}
@@ -62,7 +62,7 @@ export function Packages({ dict, whatsappHref }: Props) {
                 <p
                   className={cn(
                     "mt-1 text-sm",
-                    plan.highlight ? "text-ink/60" : "text-bone/50",
+                    plan.highlight ? "text-bone/80" : "text-bone/50",
                   )}
                 >
                   {plan.period}
@@ -74,13 +74,13 @@ export function Packages({ dict, whatsappHref }: Props) {
                       key={j}
                       className={cn(
                         "flex items-start gap-3 text-sm",
-                        plan.highlight ? "text-ink/80" : "text-bone/70",
+                        plan.highlight ? "text-bone/90" : "text-bone/70",
                       )}
                     >
                       <span
                         className={cn(
                           "mt-2 inline-block h-px w-3 flex-shrink-0",
-                          plan.highlight ? "bg-ink/60" : "bg-bone/50",
+                          plan.highlight ? "bg-bone/80" : "bg-rose/60",
                         )}
                       />
                       {perk}
@@ -95,8 +95,8 @@ export function Packages({ dict, whatsappHref }: Props) {
                   className={cn(
                     "mt-10 inline-flex items-center justify-center border px-6 py-3 text-mono transition-all",
                     plan.highlight
-                      ? "border-ink bg-ink text-bone hover:bg-transparent hover:text-ink"
-                      : "border-bone/40 text-bone hover:border-bone hover:bg-bone hover:text-ink",
+                      ? "border-bone bg-bone text-rose hover:bg-transparent hover:text-bone"
+                      : "border-rose/50 text-bone hover:border-rose hover:bg-rose hover:text-bone",
                   )}
                 >
                   {dict.packages.cta}
@@ -136,7 +136,7 @@ export function Packages({ dict, whatsappHref }: Props) {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border border-bone bg-bone px-6 py-3 text-mono text-ink transition-all hover:bg-transparent hover:text-bone"
+                className="border border-rose bg-rose px-6 py-3 text-mono text-bone transition-all hover:bg-transparent hover:text-rose"
               >
                 {dict.packages.cta}
               </a>

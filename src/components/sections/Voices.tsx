@@ -17,7 +17,7 @@ export function Voices({ dict }: Props) {
           {dict.voices.quotes.map((q, i) => (
             <Reveal key={i} delay={(i % 3) * 0.08} fromY={40}>
               <figure className="frame-thin relative flex h-full flex-col justify-between p-8 md:p-10">
-                <div className="text-mono text-bone/30">★ ★ ★ ★ ★</div>
+                <div className="text-mono text-rose">★ ★ ★ ★ ★</div>
                 <blockquote className="mt-6 text-lg leading-relaxed text-bone md:text-xl">
                   <span className="text-bone/40">&ldquo;</span>
                   {q.text}

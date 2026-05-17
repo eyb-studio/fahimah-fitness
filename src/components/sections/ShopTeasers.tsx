@@ -6,10 +6,13 @@ import type { Dictionary, Locale } from "@/lib/dictionaries";
 type Props = { dict: Dictionary; lang: Locale };
 
 const TEASER_IMAGES = {
+  // Packages — women in studio class
   packages:
-    "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1600&auto=format&fit=crop",
+  // Wellness shop — supplements + beauty
   supplements:
-    "https://images.unsplash.com/photo-1579722821273-0f6c1b5d0b95?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=1600&auto=format&fit=crop",
+  // Nutrition — healthy bowl
   diet:
     "https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1600&auto=format&fit=crop",
 };
@@ -43,8 +46,8 @@ export function ShopTeasers({ dict, lang }: Props) {
     <section className="relative bg-coal py-24 md:py-32">
       <div className="mx-auto max-w-[1600px] px-6 md:px-12">
         <SectionHeader
-          eyebrow={lang === "ar" ? "كل شيء بمكان واحد" : "Everything under one roof"}
-          title={lang === "ar" ? "تمرّن. تغذّى. استشفِ." : "Train. Fuel. Recover."}
+          eyebrow={lang === "ar" ? "كل شيء في مكان واحد" : "Everything you need"}
+          title={lang === "ar" ? "تدرّبي. تغذّي. تألّقي." : "Train. Fuel. Glow."}
         />
 
         <div className="mt-16 grid grid-cols-1 gap-px bg-bone/10 md:grid-cols-3">

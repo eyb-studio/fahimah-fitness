@@ -1,4 +1,4 @@
-import { Ab7Logo } from "@/components/Ab7Logo";
+import { FahimaLogo } from "@/components/FahimaLogo";
 import type { Dictionary, Locale } from "@/lib/dictionaries";
 import Link from "next/link";
 
@@ -26,10 +26,12 @@ export function Footer({ dict, lang }: Props) {
             <Link
               href={`/${lang}`}
               className="inline-flex items-center gap-3 text-bone"
-              aria-label="AB7 Gym home"
+              aria-label="Fahima Fitness home"
             >
-              <Ab7Logo markOnly className="h-10 w-10" />
-              <span className="text-display text-2xl tracking-wider">AB7 GYM</span>
+              <FahimaLogo markOnly className="h-10 w-10" />
+              <span className="text-display text-2xl tracking-wider">
+                FAHIMA <span className="text-rose">FITNESS</span>
+              </span>
             </Link>
             <p className="mt-6 max-w-xs text-bone/50">
               {dict.footer.tagline_small}

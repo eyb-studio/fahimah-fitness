@@ -16,8 +16,8 @@ export default async function DietFoodPage({
   const whatsapp = whatsappLink(
     dict.cta.phone,
     lang === "ar"
-      ? "السلام عليكم AB7، أرغب بالاشتراك في باقة الوجبات."
-      : "Hi AB7 — I'd like to subscribe to the diet food plan.",
+      ? "السلام عليكم فهيمة فيتنس، أرغب بحجز استشارة تغذية."
+      : "Hi Fahima Fitness — I'd like to book a nutrition consult.",
   );
 
   return (

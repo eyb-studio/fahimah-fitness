@@ -1,15 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  /* Palette — pure cinematic monochrome */
-  --color-ink: #000000;
-  --color-bone: #f5f2ec;
-  --color-bone-dim: #e8e3d8;
-  --color-ash: #c9c5bd;
-  --color-stone: #8a877f;
-  --color-slate: #4a4843;
-  --color-coal: #1c1b19;
-  --color-pitch: #0a0a0a;
+  /* Palette — cinematic dark with a warm rose undertone */
+  --color-ink: #0a0608;
+  --color-bone: #faf3f5;
+  --color-bone-dim: #ebdde2;
+  --color-ash: #c9b5bd;
+  --color-stone: #8a747e;
+  --color-slate: #4a3a40;
+  --color-coal: #1a1115;
+  --color-pitch: #050203;
+
+  /* Brand accent — the Fahima pink */
+  --color-rose: #ec3884;
+  --color-rose-soft: #f9d2e0;
+  --color-rose-deep: #b81e62;
 
   /* Typography */
   --font-display: var(--font-anton);
@@ -50,8 +55,8 @@
   }
 
   ::selection {
-    background: var(--color-bone);
-    color: var(--color-ink);
+    background: var(--color-rose);
+    color: var(--color-bone);
   }
 
   /* Custom dot cursor on desktop */

@@ -34,8 +34,8 @@ export function SupplementsShop({ dict, whatsappBase }: Props) {
                 className={cn(
                   "border px-4 py-2 text-mono transition-all",
                   active === c
-                    ? "border-bone bg-bone text-ink"
-                    : "border-bone/20 text-bone/70 hover:border-bone/60 hover:text-bone",
+                    ? "border-rose bg-rose text-bone"
+                    : "border-bone/20 text-bone/70 hover:border-rose/60 hover:text-bone",
                 )}
               >
                 {c}
@@ -64,8 +64,8 @@ export function SupplementsShop({ dict, whatsappBase }: Props) {
                       }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
-                    <div className="absolute left-4 top-4 frame-thin px-2.5 py-1">
-                      <span className="text-mono text-bone">{p.tag}</span>
+                    <div className="absolute left-4 top-4 border border-rose/70 bg-ink/40 px-2.5 py-1 backdrop-blur-sm">
+                      <span className="text-mono text-rose">{p.tag}</span>
                     </div>
                   </div>
 

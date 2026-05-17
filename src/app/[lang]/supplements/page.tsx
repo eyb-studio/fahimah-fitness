@@ -16,8 +16,8 @@ export default async function SupplementsPage({
   const whatsappBase = whatsappLink(
     dict.cta.phone,
     lang === "ar"
-      ? "السلام عليكم AB7، أرغب بطلب مكمل غذائي"
-      : "Hi AB7 — I'd like to order this supplement",
+      ? "السلام عليكم فهيمة فيتنس، أرغب بطلب منتج"
+      : "Hi Fahima Fitness — I'd like to order this product",
   );
 
   return (

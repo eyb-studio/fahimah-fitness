@@ -2,17 +2,17 @@ import { cn } from "@/lib/cn";
 
 type Props = {
   className?: string;
-  /** When true, render only the compact mark (just "7") with a tight square viewBox. */
+  /** When true, render only the compact mark (just "F" in a thin frame). */
   markOnly?: boolean;
   outline?: boolean;
 };
 
 /**
- * AB7 wordmark — typographic, set in Anton for a heavy, condensed feel.
- * Mark-only mode renders just the "7" inside a thin square frame, sized
- * to align flush with adjacent text in the nav.
+ * Fahima Fitness wordmark — typographic, set in Anton.
+ * The mark-only variant renders an "F" inside a thin square frame, in the
+ * brand rose. Used in the Nav and Footer.
  */
-export function Ab7Logo({ className, markOnly, outline }: Props) {
+export function FahimaLogo({ className, markOnly, outline }: Props) {
   const fill = outline ? "none" : "currentColor";
   const stroke = outline ? "currentColor" : "none";
 
@@ -21,7 +21,7 @@ export function Ab7Logo({ className, markOnly, outline }: Props) {
       <svg
         viewBox="0 0 100 100"
         className={cn("h-auto w-auto", className)}
-        aria-label="AB7"
+        aria-label="Fahima Fitness"
       >
         <rect
           x="3"
@@ -29,7 +29,7 @@ export function Ab7Logo({ className, markOnly, outline }: Props) {
           width="94"
           height="94"
           fill="none"
-          stroke="currentColor"
+          stroke="var(--color-rose)"
           strokeWidth={outline ? 3 : 4}
         />
         <text
@@ -37,14 +37,14 @@ export function Ab7Logo({ className, markOnly, outline }: Props) {
           y="78"
           textAnchor="middle"
           fontFamily="var(--font-anton), 'Anton', sans-serif"
-          fontSize="78"
+          fontSize="74"
           fontWeight="400"
           letterSpacing="-2"
           fill={fill}
           stroke={stroke}
           strokeWidth={outline ? 1.2 : 0}
         >
-          7
+          F
         </text>
       </svg>
     );
@@ -52,9 +52,9 @@ export function Ab7Logo({ className, markOnly, outline }: Props) {
 
   return (
     <svg
-      viewBox="0 0 280 100"
+      viewBox="0 0 360 100"
       className={cn("h-auto w-auto", className)}
-      aria-label="AB7 GYM"
+      aria-label="FAHIMA FITNESS"
     >
       <rect
         x="3"
@@ -62,7 +62,7 @@ export function Ab7Logo({ className, markOnly, outline }: Props) {
         width="94"
         height="94"
         fill="none"
-        stroke="currentColor"
+        stroke="var(--color-rose)"
         strokeWidth={outline ? 3 : 4}
       />
       <text
@@ -70,26 +70,26 @@ export function Ab7Logo({ className, markOnly, outline }: Props) {
         y="78"
         textAnchor="middle"
         fontFamily="var(--font-anton), 'Anton', sans-serif"
-        fontSize="78"
+        fontSize="74"
         fontWeight="400"
         letterSpacing="-2"
-        fill={fill}
+        fill="var(--color-rose)"
         stroke={stroke}
         strokeWidth={outline ? 1.2 : 0}
       >
-        7
+        F
       </text>
       <text
         x="118"
-        y="62"
+        y="58"
         fontFamily="var(--font-anton), 'Anton', sans-serif"
-        fontSize="58"
-        letterSpacing="6"
+        fontSize="44"
+        letterSpacing="4"
         fill={fill}
         stroke={stroke}
         strokeWidth={outline ? 1 : 0}
       >
-        AB7
+        FAHIMA
       </text>
       <text
         x="118"
@@ -98,9 +98,9 @@ export function Ab7Logo({ className, markOnly, outline }: Props) {
         fontSize="11"
         letterSpacing="6"
         fill={fill}
-        opacity="0.55"
+        opacity="0.6"
       >
-        GYM · AJMAN
+        FITNESS · AJMAN
       </text>
     </svg>
   );

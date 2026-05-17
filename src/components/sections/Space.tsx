@@ -5,9 +5,12 @@ import type { Dictionary } from "@/lib/dictionaries";
 type Props = { dict: Dictionary };
 
 const SPACE_IMAGES = [
-  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1605296867424-35fc25c9212a?q=80&w=1600&auto=format&fit=crop",
+  // Sea-view studio — ocean / corniche
+  "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=1600&auto=format&fit=crop",
+  // Group fitness class
+  "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1600&auto=format&fit=crop",
+  // Studio interior with mats
+  "https://images.unsplash.com/photo-1540206395-68808572332f?q=80&w=1600&auto=format&fit=crop",
 ];
 
 export function Space({ dict }: Props) {

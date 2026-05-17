@@ -5,12 +5,18 @@ import type { Dictionary } from "@/lib/dictionaries";
 type Props = { dict: Dictionary };
 
 const DISC_IMAGES = [
-  "https://images.unsplash.com/photo-1517344884509-a0c97ec11bcc?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?q=80&w=1200&auto=format&fit=crop",
+  // Fat To Fit — women's HIIT
   "https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop",
+  // Step Aero — women's step class
+  "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1200&auto=format&fit=crop",
+  // Boxing — women boxing
+  "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?q=80&w=1200&auto=format&fit=crop",
+  // Strength Training — woman lifting
+  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop",
+  // Zumba — dance fitness
+  "https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=1200&auto=format&fit=crop",
+  // Personal Training — coach + client
+  "https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=1200&auto=format&fit=crop",
 ];
 
 export function Disciplines({ dict }: Props) {
@@ -38,8 +44,8 @@ export function Disciplines({ dict }: Props) {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent" />
 
-                  <div className="absolute top-6 left-6 frame-thin px-3 py-1">
-                    <span className="text-mono text-bone">{item.tag}</span>
+                  <div className="absolute top-6 left-6 border border-rose/70 bg-ink/40 px-3 py-1 backdrop-blur-sm">
+                    <span className="text-mono text-rose">{item.tag}</span>
                   </div>
 
                   <div className="absolute inset-x-6 bottom-6 md:inset-x-8 md:bottom-8">

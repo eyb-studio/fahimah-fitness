@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Ab7Logo } from "./Ab7Logo";
+import { FahimaLogo } from "./FahimaLogo";
 import { cn } from "@/lib/cn";
 import type { Dictionary, Locale } from "@/lib/dictionaries";
 
@@ -73,12 +73,12 @@ export function Nav({ lang, dict }: Props) {
             <Link
               href={`/${lang}`}
               className="flex items-center gap-2.5 text-bone"
-              aria-label="AB7 Gym home"
+              aria-label="Fahima Fitness home"
               onClick={() => setOpen(false)}
             >
-              <Ab7Logo markOnly className="h-7 w-7" />
+              <FahimaLogo markOnly className="h-7 w-7" />
               <span className="text-display text-xl leading-none tracking-[0.18em]">
-                AB7
+                FAHIMA
               </span>
             </Link>
 
@@ -105,7 +105,7 @@ export function Nav({ lang, dict }: Props) {
               </Link>
               <Link
                 href={`/${lang}/packages`}
-                className="hidden border border-bone/40 px-5 py-2.5 text-mono text-bone transition-all hover:border-bone hover:bg-bone hover:text-ink sm:inline-block"
+                className="hidden border border-rose/60 px-5 py-2.5 text-mono text-bone transition-all hover:border-rose hover:bg-rose hover:text-bone sm:inline-block"
               >
                 {dict.nav.join}
               </Link>

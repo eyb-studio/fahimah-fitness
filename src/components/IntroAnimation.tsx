@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 const STAGE_DRAW = 1500; // ms — outline stroke draws in
-const STAGE_FILL = 900; // ms — outline → filled mark, AB7 fades in
+const STAGE_FILL = 900; // ms — outline → filled mark, wordmark fades in
 const STAGE_HOLD = 600; // ms — let the logo breathe
 const STAGE_EXIT = 700; // ms — overlay fades out
 const TOTAL = STAGE_DRAW + STAGE_FILL + STAGE_HOLD + STAGE_EXIT;
@@ -63,11 +63,11 @@ export function IntroAnimation() {
 
       <div className="alpha-intro-stage relative w-[min(70vw,460px)] text-bone">
         <svg viewBox="0 0 240 280" className="h-auto w-full" aria-hidden>
-          {/* Outline frame that draws via CSS */}
+          {/* Outline frame that draws via CSS — in brand rose */}
           <g
             className="alpha-intro-outline"
             fill="none"
-            stroke="currentColor"
+            stroke="var(--color-rose)"
             strokeWidth={2.2}
             strokeLinejoin="miter"
             strokeLinecap="square"
@@ -78,8 +78,8 @@ export function IntroAnimation() {
             />
           </g>
 
-          {/* "7" — fades in after outline draws */}
-          <g className="alpha-intro-fill" fill="currentColor">
+          {/* "F" — fades in after outline draws, in rose */}
+          <g className="alpha-intro-fill">
             <text
               x="120"
               y="160"
@@ -87,35 +87,35 @@ export function IntroAnimation() {
               fontFamily="var(--font-anton), 'Anton', sans-serif"
               fontSize="140"
               letterSpacing="-4"
-              fill="currentColor"
+              fill="var(--color-rose)"
             >
-              7
+              F
             </text>
           </g>
 
-          {/* AB7 wordmark */}
+          {/* FAHIMA FITNESS wordmark */}
           <text
             className="alpha-intro-wordmark"
             x="120"
             y="225"
             textAnchor="middle"
             fontFamily="var(--font-anton), 'Anton', sans-serif"
-            fontSize="34"
-            letterSpacing="8"
+            fontSize="28"
+            letterSpacing="6"
             fill="currentColor"
           >
-            AB7 GYM
+            FAHIMA FITNESS
           </text>
 
-          {/* Underline */}
+          {/* Underline — rose */}
           <line
             className="alpha-intro-underline"
-            x1="85"
+            x1="80"
             y1="240"
-            x2="155"
+            x2="160"
             y2="240"
-            stroke="currentColor"
-            strokeWidth="1"
+            stroke="var(--color-rose)"
+            strokeWidth="1.2"
           />
 
           {/* Subline */}
@@ -130,7 +130,7 @@ export function IntroAnimation() {
             fill="currentColor"
             opacity="0.5"
           >
-            AJMAN · UAE
+            AJMAN · LADIES ONLY
           </text>
         </svg>
       </div>

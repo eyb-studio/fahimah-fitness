@@ -33,7 +33,7 @@ export function Hero({ dict, lang }: Props) {
           className="absolute inset-0 cinema-img bg-cover bg-center bg-no-repeat"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2400&auto=format&fit=crop')",
+              "url('https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=2400&auto=format&fit=crop')",
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/40 to-ink" />
@@ -46,7 +46,7 @@ export function Hero({ dict, lang }: Props) {
       >
         <div className="mx-auto max-w-[1600px]">
           <p
-            className="reveal text-mono text-bone/60"
+            className="reveal text-mono text-rose"
             style={{ ["--reveal-delay" as string]: "0.1s" }}
           >
             {dict.hero.eyebrow}
@@ -80,7 +80,7 @@ export function Hero({ dict, lang }: Props) {
           >
             <a
               href={`/${lang}/packages`}
-              className="group relative overflow-hidden border border-bone bg-bone px-8 py-4 text-mono text-ink transition-all hover:bg-transparent hover:text-bone"
+              className="group relative overflow-hidden border border-rose bg-rose px-8 py-4 text-mono text-bone transition-all hover:bg-transparent hover:text-rose"
             >
               <span className="relative z-10">{dict.hero.cta_primary}</span>
             </a>

@@ -15,8 +15,8 @@ export default async function PackagesPage({
   const whatsapp = whatsappLink(
     dict.cta.phone,
     lang === "ar"
-      ? "السلام عليكم، أرغب بالاشتراك في AB7 جيم."
-      : "Hi AB7 Gym — I'd like to subscribe to a package.",
+      ? "السلام عليكم فهيمة فيتنس، أرغب بالاشتراك في باقة."
+      : "Hi Fahima Fitness — I'd like to subscribe to a package.",
   );
 
   return (

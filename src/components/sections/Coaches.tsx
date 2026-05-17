@@ -5,9 +5,9 @@ import type { Dictionary } from "@/lib/dictionaries";
 type Props = { dict: Dictionary };
 
 const COACH_IMAGES = [
-  "https://images.unsplash.com/photo-1605296867424-35fc25c9212a?q=80&w=1200&auto=format&fit=crop",
   "https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=1200&auto=format&fit=crop",
   "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=1200&auto=format&fit=crop",
 ];
 
 export function Coaches({ dict }: Props) {
